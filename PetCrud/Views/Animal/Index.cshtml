@@ -1,0 +1,48 @@
+﻿@model IEnumerable<PetCrud.Models.Animal>
+
+@{
+    ViewData["Title"] = "Index";
+}
+<div style="text-align:center">
+    <h1>Cadastrar de Animal</h1>
+</div>
+
+<p>
+    <a class="btn btn-info" asp-action="Create">Cadastrar</a>
+</p>
+<table class="table table-dark table-striped">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Nome)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Idade)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Raca)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Nome)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Idade)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Raca)
+            </td>
+            <td>
+                    <a class="btn btn-outline-info" asp-action="Edit" asp-route-id="@item.IdAnimal">Edit</a> |
+                    <a class="btn btn-outline-info" asp-action="Details" asp-route-id="@item.IdAnimal">Details</a> |
+                    <a class="btn btn-outline-info" asp-action="Delete" asp-route-id="@item.IdAnimal">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

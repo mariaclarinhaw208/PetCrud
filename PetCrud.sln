@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PetCrud", "PetCrud\PetCrud.csproj", "{5071BA5D-7294-496C-880B-735576D2D7BF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5071BA5D-7294-496C-880B-735576D2D7BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5071BA5D-7294-496C-880B-735576D2D7BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5071BA5D-7294-496C-880B-735576D2D7BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5071BA5D-7294-496C-880B-735576D2D7BF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {104CEA38-E820-4536-BE96-E7F32846A73F}
+	EndGlobalSection
+EndGlobal
