@@ -67,7 +67,7 @@ A interface foi desenvolvida utilizando:
 ## Clone o repositório
 
 ```bash
-git clone 
+git clone https://github.com/mariaclarinhaw208/PetCrud.git
 ```
 
 ## Abra a solução
